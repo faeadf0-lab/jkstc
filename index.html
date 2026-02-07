@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>JKS Computer Training Center | ভর্তি চলছে</title>
+  <meta name="description" content="Gaibandha: Basic Computer, Website Development, Website Design, SEO, AI Graphics Design, Video Editing. ভর্তি চলছে 30% Off!" />
+  <meta name="keywords" content="Computer Training Gaibandha, Web Design Course, Web Development, SEO Training, AI Graphics Design, Video Editing, Basic Computer, JKS Training Center" />
+  <meta name="author" content="JKS Computer Training Center" />
+
+  <!-- Open Graph (Facebook/WhatsApp preview) -->
+  <meta property="og:title" content="JKS Computer Training Center | ভর্তি চলছে" />
+  <meta property="og:description" content="Basic Computer, Web Design/Development, SEO, AI Graphics Design, Video Editing — Gaibandha. ৩০% ছাড় চলছে!" />
+  <meta property="og:type" content="website" />
+  <!-- <meta property="og:image" content="https://yourdomain.com/cover.jpg" /> -->
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --muted:#b8c2e0;
+      --text:#eef2ff;
+      --brand:#4f8cff;
+      --brand2:#22c55e;
+      --warn:#f59e0b;
+      --line: rgba(255,255,255,.12);
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --radius: 18px;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.08);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans Bengali", sans-serif;
+      background: radial-gradient(1200px 600px at 20% 10%, rgba(79,140,255,.35), transparent 60%),
+                  radial-gradient(900px 500px at 80% 0%, rgba(34,197,94,.25), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+    }
+    a{text-decoration:none;color:inherit}
+    .wrap{max-width:1100px;margin:auto;padding:18px}
+
+    /* Header */
+    .topbar{
+      display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;
+      gap:12px;
+      position:sticky;top:0;z-index:10;
+      backdrop-filter: blur(10px);
+      background: rgba(11,16,32,.55);
+      border-bottom: 1px solid var(--line);
+      padding:12px 14px;
+      border-radius: 16px;
+      margin-top: 10px;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:52px;height:52px;border-radius:14px;
+      background:#fff;display:grid;place-items:center;
+      font-weight:900;color:#000;
+      letter-spacing:.5px;
+    }
+    .brand h1{margin:0;font-size:16px}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+    .nav{
+      display:flex;gap:10px;align-items:center;flex-wrap:wrap;
+    }
+    .nav a{
+      padding:8px 10px;border-radius:12px;
+      border:1px solid transparent;
+      color: var(--muted);
+      font-size:14px;
+    }
+    .nav a:hover{
+      border-color: var(--line);
+      color: var(--text);
+      background: rgba(255,255,255,.05);
+    }
+
+    .btn{
+      padding:10px 16px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--brand),var(--brand2));
+      color:#fff;
+      font-weight:700;
+      box-shadow:var(--shadow);
+      display:inline-block;
+      border:0;
+      cursor:pointer;
+    }
+    .btn--small{padding:9px 12px;font-size:14px}
+
+    /* Hero */
+    .hero{
+      margin-top:18px;
+      padding:28px;
+      border-radius:var(--radius);
+      background:var(--card2);
+      border:1px solid var(--line);
+    }
+    .hero h2{margin:8px 0 8px 0;font-size:28px;line-height:1.15}
+    .hero p{margin:0;color:var(--muted);max-width: 65ch}
+    .badge{
+      display:inline-block;
+      background:rgba(245,158,11,.2);
+      color:var(--warn);
+      padding:6px 12px;
+      border-radius:999px;
+      font-size:13px;
+      margin-bottom:10px;
+      font-weight:700;
+    }
+
+    /* Contact Buttons */
+    .contact{
+      display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;
+    }
+    .call{background:linear-gradient(135deg,#22c55e,#16a34a)}
+    .whatsapp{background:linear-gradient(135deg,#25D366,#128C7E)}
+    .ghost{
+      background: rgba(255,255,255,.06);
+      border: 1px solid var(--line);
+      box-shadow: none;
+    }
+
+    /* Sections */
+    .section{
+      margin-top:22px;
+      padding:18px;
+      border-radius:var(--radius);
+      background:var(--card);
+      border:1px solid var(--line);
+    }
+    .section h3{margin:0 0 8px 0;font-size:20px}
+    .section p{margin:0;color:var(--muted)}
+
+    /* Courses */
+    .courses{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:16px;
+      margin-top:14px;
+    }
+    .card{
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:16px;
+    }
+    .card h4{margin:0 0 8px 0;font-size:18px}
+    .card p{margin:0;font-size:14px;color:var(--muted)}
+
+    /* Form */
+    form{margin-top:14px}
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:12px;
+    }
+    @media (max-width: 640px){
+      .grid{grid-template-columns:1fr}
+      .hero h2{font-size:24px}
+    }
+    label{display:block;font-size:13px;color:var(--muted);margin:0 0 6px 2px}
+    input, select, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background: rgba(11,16,32,.55);
+      color: var(--text);
+      outline: none;
+    }
+    textarea{min-height:110px; resize:vertical}
+
+    .footer{
+      margin:26px 0 10px 0;
+      color:var(--muted);
+      text-align:center;
+      font-size:13px;
+      opacity:.95;
+    }
+    .mini{
+      display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+      margin-top:10px;
+    }
+    .pill{
+      display:inline-block;
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size:13px;
+    }
+    .note{
+      margin-top:10px;
+      font-size:13px;
+      color: var(--muted);
+      line-height:1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">JKS</div>
+        <div>
+          <h1>JKS Computer Training Center</h1>
+          <p>Gaibandha • ভর্তি চলছে • ৩০% ছাড়</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn--small">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <span class="badge">ভর্তি চলছে • ৩০% ছাড়</span>
+      <h2>কম্পিউটার শিখুন বাস্তব কাজের মাধ্যমে — গাইবান্ধা</h2>
+      <p>
+        Basic Computer, Website Design/Development, SEO, AI Graphics Design, Video Editing —
+        শুরু থেকে প্রজেক্ট পর্যন্ত হাতে-কলমে শেখানো হয়।
+      </p>
+
+      <div class="mini" aria-label="Highlights">
+        <span class="pill">ক্লাস: অফলাইন/অনলাইন</span>
+        <span class="pill">সার্টিফিকেট</span>
+        <span class="pill">সাপোর্ট: ফ্রি গাইডলাইন</span>
+        <span class="pill">প্র্যাকটিস ল্যাব</span>
+      </div>
+
+      <div class="contact">
+        <!-- নিজের নাম্বার বসাও -->
+        <a class="btn call" href="tel:+8801973832293">Call Now</a>
+
+        <!-- WhatsApp নম্বর ঠিক করে দাও (country code সহ, + বাদ দিয়ে) -->
+        <a class="btn whatsapp" href="https://wa.me/8801973832293" target="_blank" rel="noopener">WhatsApp</a>
+
+        <a class="btn ghost" href="#admission">ভর্তির ফর্ম</a>
+      </div>
+
+     
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="section">
+      <h3>আমাদের কোর্সসমূহ</h3>
+      <p>আপনার লক্ষ্য অনুযায়ী কোর্স নির্বাচন করুন।</p>
+
+      <div class="courses">
+        <div class="card">
+          <h4>Basic Computer</h4>
+          <p>Typing, MS Office, Internet, Email, Printing, File Management.</p>
+        </div>
+        <div class="card">
+          <h4>Web Design</h4>
+          <p>HTML, CSS, Responsive Design, Project-based learning.</p>
+        </div>
+        <div class="card">
+          <h4>Web Development</h4>
+          <p>JavaScript, Front-end/Back-end concept, Website making.</p>
+        </div>
+        <div class="card">
+          <h4>SEO (Search Engine Optimization)</h4>
+          <p>On-page, Off-page, Local SEO, Ranking basics.</p>
+        </div>
+        <div class="card">
+          <h4>AI Graphics Design</h4>
+          <p>Logo, Poster, Banner, Social Media Design with AI tools.</p>
+        </div>
+        <div class="card">
+          <h4>Video Editing</h4>
+          <p>Reels, Shorts, YouTube editing, transitions, captions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h3>আমাদের সম্পর্কে</h3>
+      <p>
+        JKS Computer Training Center গাইবান্ধায় দক্ষ প্রশিক্ষকের মাধ্যমে
+        হাতে-কলমে কাজ শেখায়। নতুনরা যেন দ্রুত শিখে কাজ করতে পারে—এটাই আমাদের লক্ষ্য।
+      </p>
+    </section>
+
+    <!-- Admission -->
+    <section id="admission" class="section">
+      <h3>ভর্তি ফর্ম</h3>
+      <p>নিচের ফর্ম পূরণ করলে আমরা কল/মেসেজ করে যোগাযোগ করবো।</p>
+
+      <!-- Static site হলে form submission কাজ করবে না (server লাগবে).
+           তবে মেসেজ/ওয়াটসঅ্যাপ-এ পাঠানোর জন্য নিচে JS দেওয়া আছে। -->
+      <form id="admissionForm">
+        <div class="grid">
+          <div>
+            <label for="name">আপনার নাম</label>
+            <input id="name" name="name" type="text" placeholder="যেমন: রাসেল" required />
+          </div>
+          <div>
+            <label for="phone">মোবাইল নম্বর</label>
+            <input id="phone" name="phone" type="tel" placeholder="01XXXXXXXXX" required />
+          </div>
+          <div>
+            <label for="course">কোন কোর্স করতে চান?</label>
+            <select id="course" name="course" required>
+              <option value="">কোর্স নির্বাচন করুন</option>
+              <option>Basic Computer</option>
+              <option>Web Design</option>
+              <option>Web Development</option>
+              <option>SEO</option>
+              <option>AI Graphics Design</option>
+              <option>Video Editing</option>
+            </select>
+          </div>
+          <div>
+            <label for="time">ক্লাস টাইম</label>
+            <select id="time" name="time" required>
+              <option value="">টাইম নির্বাচন করুন</option>
+              <option>সকাল</option>
+              <option>দুপুর</option>
+              <option>বিকাল</option>
+              <option>রাত</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-top:12px">
+          <label for="msg">আপনার বার্তা (ঐচ্ছিক)</label>
+          <textarea id="msg" name="msg" placeholder="যেমন: ক্লাস ফি ও সময়সূচি জানতে চাই"></textarea>
+        </div>
+
+        <div class="contact">
+          <button type="submit" class="btn">WhatsApp এ পাঠান</button>
+          <a class="btn ghost" href="#contact">ঠিকানা দেখুন</a>
+        </div>
+
+       
+      </form>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h3>যোগাযোগ</h3>
+      <p>ঠিকানা: গাইবান্ধা (এখানে আপনার সঠিক লোকেশন/বাজার/রোড লিখুন)</p>
+
+      <div class="contact" style="margin-top:14px">
+        <a class="btn call" href="tel:+8801973832293">Call</a>
+        <a class="btn whatsapp" href="https://wa.me/8801973832293" target="_blank" rel="noopener">WhatsApp</a>
+        <!-- Google Map link বসাতে পারেন -->
+        <a class="btn ghost" href="https://maps.app.goo.gl/tHYQxSD6JpbLfeRt6" target="_blank" rel="noopener">Google Map</a>
+      </div>
+
+      
+    </section>
+
+    <footer class="footer">
+      © <span id="year"></span> JKS Computer Training Center • Developed by JKS
+    </footer>
+  </div>
+
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // WhatsApp submit (client-side)
+    document.getElementById('admissionForm').addEventListener('submit', function(e){
+      e.preventDefault();
+
+      var name  = document.getElementById('name').value.trim();
+      var phone = document.getElementById('phone').value.trim();
+      var course= document.getElementById('course').value.trim();
+      var time  = document.getElementById('time').value.trim();
+      var msg   = document.getElementById('msg').value.trim();
+
+      // আপনার WhatsApp নম্বর (country code সহ, + ছাড়া)
+      var WA_NUMBER = "8801973832293";
+
+      var text =
+        "ভর্তি তথ্য:%0A" +
+        "নাম: " + encodeURIComponent(name) + "%0A" +
+        "মোবাইল: " + encodeURIComponent(phone) + "%0A" +
+        "কোর্স: " + encodeURIComponent(course) + "%0A" +
+        "টাইম: " + encodeURIComponent(time) + "%0A" +
+        (msg ? ("বার্তা: " + encodeURIComponent(msg) + "%0A") : "");
+
+      var url = "https://wa.me/" + WA_NUMBER + "?text=" + text;
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
